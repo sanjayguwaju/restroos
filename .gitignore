@@ -1,0 +1,10 @@
+.env
+*.sql
+.DS_Store
+backend/target/
+backend/.idea/
+backend/*.iml
+backend/uploads/
+frontend/node_modules/
+frontend/dist/
+free-react-tailwind-admin-dashboard-main/
