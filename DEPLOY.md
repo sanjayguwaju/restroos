@@ -37,3 +37,9 @@ Add these in **Settings → Secrets and variables → Actions**:
 - `VPS_USER`: `developer`
 - `VPS_SSH_KEY`: contents of `~/.ssh/gh_deploy` on the VPS
 - `GHCR_TOKEN`: *(only needed if the GHCR packages are private)* Classic PAT with `read:packages`
+
+> **Tip:** Both `restroos-backend` and `restroos-frontend` GHCR packages are public. If `docker compose pull` on the VPS ever fails with `denied`, run `docker logout ghcr.io` on the VPS to clear any expired `ghs_` token.
+
+## 3. Live Production URL
+
+- **App & API:** https://restroos.tecobit.com.np
